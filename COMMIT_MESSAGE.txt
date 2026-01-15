@@ -1,0 +1,11 @@
+docs: document `--scan-all-users` / `--all-users` flag for Windows
+
+Add documentation for the Windows scan flag `--scan-all-users` (alias `--all-users`).
+This flag instructs the full system scan to include additional user profiles under `C:\Users\…`
+(for example `C:\Users\OtherUser`) and extends the set of candidate paths scanned (common
+locations include AppData caches and global `node_modules` for npm, yarn, pnpm, bun, and nvm
+installations). Note that scanning other user profiles may require Administrator privileges;
+directories that are not readable will be skipped. Include a short usage example and mention that
+`run-scanner.bat` forwards all CLI arguments to `scan.js`.
+
+Refs: update docs for Windows multi-user scanning; no behavior change.
